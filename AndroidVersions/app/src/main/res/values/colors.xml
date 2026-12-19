@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="header_bg">#0F292E</color>
+    <color name="mist_bg">#F4F7F6</color>
+    <color name="card_even">#FFFFFF</color>
+    <color name="card_odd">#E8F3F1</color>
+    <color name="card_border">#D5E5E2</color>
+    <color name="badge_bg">#D1EAE4</color>
+    <color name="badge_text">#0A4D44</color>
+    <color name="text_primary">#142326</color>
+    <color name="text_secondary">#7B928F</color>
+    <color name="icon_container_bg">#D8EAE7</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
